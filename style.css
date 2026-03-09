@@ -1,0 +1,93 @@
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: black;
+  color: white;
+}
+
+h1{
+    text-align: center;
+}
+
+.container {
+  background-color: gray;
+  height: auto;
+  width: auto;
+  border-radius: 1rem;
+  border: 1px solid greenyellow;
+}
+
+.input-container{
+    margin: 10px;
+    justify-content: space-between;
+}
+
+.input-container input{
+    height: 50px;
+    width: auto;
+    border-radius: 1rem;
+    border: none;
+    background: silver;
+    color: white;
+}
+.input-container button{
+    height: 50px;
+    width: auto;
+    border-radius: 1rem;
+    border: none;
+    background: silver;
+    color: white;
+}
+
+#todo-list{
+    list-style: none;
+    padding: 0;
+    width: 300px;
+}
+
+#todo-list li{
+    background: silver;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#todo-list button{
+    background: red;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#todo-list button:hover{
+    background: darkred;
+}
+
+.completed{
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+@media (max-width:500px){
+
+  .input-container{
+    flex-direction:column;
+  }
+
+  #add-task-btn {
+    width:100%;
+  }
+  #todo-input {
+    width:100%;
+    margin: 5px;
+  }
+
+}
